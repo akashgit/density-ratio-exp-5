@@ -1,0 +1,28 @@
+============================================================
+DENSITY RATIO ESTIMATOR 5 — NCE LOSS + MULTI-DOMAIN
+Qwen3.5-4B vs Gemma-4-E4B-it
+Loss: NCE with Gemma4 as known noise distribution
+============================================================
+
+Model: Qwen/Qwen2-1.5B-Instruct + LoRA (rank=16, num_labels=1)
+
+--- Per-Domain Results ---
+  math: acc=0.8187 r=0.9297 slope=0.7606 dir=81.9% (n=160)
+  coding: acc=0.7667 r=0.9519 slope=0.6408 dir=76.7% (n=60)
+  general: acc=0.7583 r=0.9086 slope=0.8168 dir=75.8% (n=120)
+
+--- COMBINED DENSITY RATIO (THE HEADLINE) ---
+  Pearson r  = 0.9166
+  Spearman r = 0.7514
+  Slope      = 0.7569
+  Direction  = 78.8%
+  n          = 340
+
+--- COMPARISON: CE (Exp 4) vs NCE (Exp 5) ---
+  Metric                      Exp 4 (CE)  Exp 5 (NCE)
+  Pearson r                       0.7799       0.9166
+  Slope                           0.0136       0.7569
+  Direction agreement             0.8225       0.7882
+
+--- KEY QUESTION: Did NCE fix the slope? ---
+  YES: Slope improved from 0.0136 to 0.7569

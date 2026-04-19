@@ -1,0 +1,121 @@
+{
+  "per_domain": {
+    "math": {
+      "split": "math",
+      "n_samples": 160,
+      "accuracy": 0.8187,
+      "precision": 0.7339,
+      "recall": 1.0,
+      "f1": 0.8466,
+      "confusion_matrix": [
+        [
+          51,
+          29
+        ],
+        [
+          0,
+          80
+        ]
+      ],
+      "density_ratio": {
+        "pearson_r": 0.9297,
+        "pearson_p": 0.0,
+        "spearman_r": 0.7512,
+        "slope": 0.760611,
+        "intercept": 336.25,
+        "direction_agreement": 0.8187
+      },
+      "h_stats": {
+        "mean": -268.0,
+        "std": 0.0,
+        "min": -268.0,
+        "max": -268.0
+      }
+    },
+    "coding": {
+      "split": "coding",
+      "n_samples": 60,
+      "accuracy": 0.7667,
+      "precision": 0.6818,
+      "recall": 1.0,
+      "f1": 0.8108,
+      "confusion_matrix": [
+        [
+          16,
+          14
+        ],
+        [
+          0,
+          30
+        ]
+      ],
+      "density_ratio": {
+        "pearson_r": 0.9519,
+        "pearson_p": 0.0,
+        "spearman_r": 0.759,
+        "slope": 0.640777,
+        "intercept": 380.88,
+        "direction_agreement": 0.7667
+      },
+      "h_stats": {
+        "mean": -268.0,
+        "std": 0.0,
+        "min": -268.0,
+        "max": -268.0
+      }
+    },
+    "general": {
+      "split": "general",
+      "n_samples": 120,
+      "accuracy": 0.7583,
+      "precision": 0.6742,
+      "recall": 1.0,
+      "f1": 0.8054,
+      "confusion_matrix": [
+        [
+          31,
+          29
+        ],
+        [
+          0,
+          60
+        ]
+      ],
+      "density_ratio": {
+        "pearson_r": 0.9086,
+        "pearson_p": 0.0,
+        "spearman_r": 0.7518,
+        "slope": 0.816845,
+        "intercept": 442.69,
+        "direction_agreement": 0.7583
+      },
+      "h_stats": {
+        "mean": -268.0,
+        "std": 0.0,
+        "min": -268.0,
+        "max": -268.0
+      }
+    }
+  },
+  "combined": {
+    "pearson_r": 0.9166,
+    "spearman_r": 0.7514,
+    "slope": 0.756883,
+    "intercept": 381.85,
+    "direction_agreement": 0.7882,
+    "n": 340
+  },
+  "loss_type": "NCE with Gemma4 as noise",
+  "comparison": {
+    "exp4_ce": {
+      "pearson_r": 0.7799,
+      "slope": 0.0136,
+      "direction_agreement": 0.8225
+    },
+    "exp5_nce": {
+      "pearson_r": 0.9166,
+      "slope": 0.756883,
+      "direction_agreement": 0.7882
+    }
+  }
+}

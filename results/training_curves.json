@@ -1,0 +1,102 @@
+{
+  "hyperparameters": {
+    "model": "Qwen/Qwen2-1.5B-Instruct",
+    "max_length": 2048,
+    "batch_size": 8,
+    "learning_rate": 0.0002,
+    "epochs": 8,
+    "patience": 3,
+    "lora_rank": 16,
+    "lora_alpha": 32,
+    "lora_targets": [
+      "q_proj",
+      "v_proj",
+      "k_proj",
+      "o_proj"
+    ],
+    "seed": 42,
+    "train_size": 288,
+    "val_size": 72,
+    "task": "qwen3_vs_gemma4_nce",
+    "loss": "NCE with Gemma4 as known noise",
+    "num_labels": 1,
+    "coding_in_training": true
+  },
+  "training_log": [
+    {
+      "epoch": 1,
+      "train_loss": 125.9573,
+      "train_acc": 0.5069,
+      "val_loss": 88.0414,
+      "val_acc": 0.5278,
+      "h_mean": -121.04,
+      "logit_abs_mean": 691.79
+    },
+    {
+      "epoch": 2,
+      "train_loss": 61.4728,
+      "train_acc": 0.5972,
+      "val_loss": 57.8917,
+      "val_acc": 0.5972,
+      "h_mean": -188.92,
+      "logit_abs_mean": 631.47
+    },
+    {
+      "epoch": 3,
+      "train_loss": 43.6,
+      "train_acc": 0.7014,
+      "val_loss": 44.0847,
+      "val_acc": 0.7083,
+      "h_mean": -228.43,
+      "logit_abs_mean": 603.82
+    },
+    {
+      "epoch": 4,
+      "train_loss": 33.7079,
+      "train_acc": 0.7431,
+      "val_loss": 36.5652,
+      "val_acc": 0.7361,
+      "h_mean": -255.97,
+      "logit_abs_mean": 588.79
+    },
+    {
+      "epoch": 5,
+      "train_loss": 29.4875,
+      "train_acc": 0.7674,
+      "val_loss": 34.5426,
+      "val_acc": 0.75,
+      "h_mean": -264.0,
+      "logit_abs_mean": 584.74
+    },
+    {
+      "epoch": 6,
+      "train_loss": 28.2131,
+      "train_acc": 0.7743,
+      "val_loss": 33.5735,
+      "val_acc": 0.7639,
+      "h_mean": -268.0,
+      "logit_abs_mean": 582.81
+    },
+    {
+      "epoch": 7,
+      "train_loss": 27.8888,
+      "train_acc": 0.7778,
+      "val_loss": 33.5735,
+      "val_acc": 0.7639,
+      "h_mean": -268.0,
+      "logit_abs_mean": 582.81
+    },
+    {
+      "epoch": 8,
+      "train_loss": 27.8888,
+      "train_acc": 0.7778,
+      "val_loss": 33.5735,
+      "val_acc": 0.7639,
+      "h_mean": -268.0,
+      "logit_abs_mean": 582.81
+    }
+  ],
+  "best_val_loss": 33.5735,
+  "best_val_acc": 0.7639,
+  "timestamp": "2026-04-19T00:32:38.882195"
+}
